@@ -1,18 +1,18 @@
 {
-  "versao": "0.14.3",
-  "notas": "Faixa Modelagem reorganizada (Elétrica, Hidráulica, Estrutural); novos botões Adaptadores PVC/BSP e Criar ventilação; Numerar colunas v20; Emissão de pranchas v1.12.0 com aba Imagens e exportação de IFC.",
+  "versao": "0.15.0",
+  "notas": "Novos botoes: Dimensionar rede, Dimensionar pressurizador e Controle de tempo. Atualizados: Replicar modelagem 1.21, Criar ventilacao 1.2.1, Transposicao 1.3.1, Prolongar conectores 1.5.0, Calculadora 3.10 e Configuracoes 2.8.",
   "arquivos": {
     "2024": {
-      "url": "https://github.com/DeeJones00/BEMETA-releases/releases/download/v0.14.3/BEMETA-0.14.3-2024.zip",
-      "sha256": "20dfc402f13931d7534277bd499fa9762e553db10a2091501aa6d833d8d7ce34"
+      "url": "https://github.com/DeeJones00/BEMETA-releases/releases/download/v0.15.0/BEMETA-0.15.0-2024.zip",
+      "sha256": "c6091b8adbc04f6a207bc2f4a1a8f0218c515eddbf9ca8cc343bb4ed3b792559"
     },
     "2025": {
-      "url": "https://github.com/DeeJones00/BEMETA-releases/releases/download/v0.14.3/BEMETA-0.14.3-2025.zip",
-      "sha256": "9bc559ef6324fbe780ade2a2db251d4243531b38f89602c3243062bef9f2cef1"
+      "url": "https://github.com/DeeJones00/BEMETA-releases/releases/download/v0.15.0/BEMETA-0.15.0-2025.zip",
+      "sha256": "800d8acffe508bd370814a98d74988175682a98c9e45af347d4d20e17753024d"
     },
     "2026": {
-      "url": "https://github.com/DeeJones00/BEMETA-releases/releases/download/v0.14.3/BEMETA-0.14.3-2026.zip",
-      "sha256": "1e06ceae101f24f997ea1158d248344912df0f4cec7a18048b0fb2ba703ffc18"
+      "url": "https://github.com/DeeJones00/BEMETA-releases/releases/download/v0.15.0/BEMETA-0.15.0-2026.zip",
+      "sha256": "99d009d811a2fb4c016b860de55760bd3dc9531a92206e37cca0a1cc653ee6df"
     }
   }
 }
