@@ -1,18 +1,18 @@
 {
-  "versao": "0.15.0",
-  "notas": "Novos botoes: Dimensionar rede, Dimensionar pressurizador e Controle de tempo. Atualizados: Replicar modelagem 1.21, Criar ventilacao 1.2.1, Transposicao 1.3.1, Prolongar conectores 1.5.0, Calculadora 3.10 e Configuracoes 2.8.",
+  "versao": "0.16.0",
+  "notas": "Novo botão Destacar traçado (v0.4.0). Dimensionar rede v0.7.0, Dimensionar pressurizador v0.4.0, Limpar projeto v1.6.0 e Teclas de iluminação v0.2.0.",
   "arquivos": {
     "2024": {
-      "url": "https://github.com/DeeJones00/BEMETA-releases/releases/download/v0.15.0/BEMETA-0.15.0-2024.zip",
-      "sha256": "c6091b8adbc04f6a207bc2f4a1a8f0218c515eddbf9ca8cc343bb4ed3b792559"
+      "url": "https://github.com/DeeJones00/BEMETA-releases/releases/download/v0.16.0/BEMETA-0.16.0-2024.zip",
+      "sha256": "683c3641b61729fe6698fb36315c1b15ff72f4b860dabb963c85e39b67c861cf"
     },
     "2025": {
-      "url": "https://github.com/DeeJones00/BEMETA-releases/releases/download/v0.15.0/BEMETA-0.15.0-2025.zip",
-      "sha256": "800d8acffe508bd370814a98d74988175682a98c9e45af347d4d20e17753024d"
+      "url": "https://github.com/DeeJones00/BEMETA-releases/releases/download/v0.16.0/BEMETA-0.16.0-2025.zip",
+      "sha256": "696f2942987590dc7654d28bc8266a817f9482f70a11d3db8b63b8f7c41fcb83"
     },
     "2026": {
-      "url": "https://github.com/DeeJones00/BEMETA-releases/releases/download/v0.15.0/BEMETA-0.15.0-2026.zip",
-      "sha256": "99d009d811a2fb4c016b860de55760bd3dc9531a92206e37cca0a1cc653ee6df"
+      "url": "https://github.com/DeeJones00/BEMETA-releases/releases/download/v0.16.0/BEMETA-0.16.0-2026.zip",
+      "sha256": "e014ec6c7f15ea5e2db87164e5eb175d19200bcc2a8c8fa069b97df05d8a5d9f"
     }
   }
 }
